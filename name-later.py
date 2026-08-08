@@ -17,7 +17,7 @@ for note in daily_notes.glob("*.md"):
     note_text = note.read_text(encoding="utf-8")
     break # I only pull one note to practice
 
-
+# Design the prompt for the model to use
 prompt = f"""
 Read the following Obsidian note.
 
